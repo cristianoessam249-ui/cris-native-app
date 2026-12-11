@@ -1,0 +1,14 @@
+{
+  "name": "cris-native-app",
+  "version": "1.0.0",
+  "private": true,
+  "main": "App.js",
+  "scripts": {
+    "start": "expo start"
+  },
+  "dependencies": {
+    "react": "18.3.1",
+    "react-native": "0.76.5",
+    "socket.io-client": "^4.8.1"
+  }
+}
